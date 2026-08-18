@@ -1,0 +1,4 @@
+interface:
+  display_name: "Confirm Before Coding"
+  short_description: "Ask confirmation before question-like coding requests."
+  default_prompt: "Use $confirm-before-coding to gate code changes behind confirmation when the request is question-like."
